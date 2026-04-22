@@ -1,0 +1,8 @@
+EXECUTIVE INSIGHTS
+====================
+
+1. Best sentiment for profitability: Greed (Avg PnL = 87.2243)
+2. Worst sentiment for profitability: Neutral (Avg PnL = 21.0053)
+3. Sentiment is a useful predictive feature for trade success.
+4. Time-of-day and trade size also impact profitability.
+5. Top traders consistently outperform average users.
